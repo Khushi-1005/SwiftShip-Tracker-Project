@@ -38,7 +38,6 @@ The project is organized into five development phases.
 
 ### Phase 1: Requirement Analysis & Planning
 
-**Progress: 90%**
 
 This phase focuses on understanding project requirements, identifying the system objectives, and planning the overall implementation.
 
@@ -52,7 +51,7 @@ Key activities:
 
 ### Phase 2: Salesforce Development – Backend & Configurations
 
-**Progress: 90%**
+
 
 This phase focuses on creating the Salesforce data structure and implementing backend automation.
 
@@ -83,7 +82,7 @@ Key activities:
 
 ### Phase 3: Agentforce Development & UI/UX Customization
 
-**Progress: 90%**
+
 
 This phase focuses on configuring the Agentforce AI agent and integrating Salesforce automation with conversational customer support.
 
@@ -119,7 +118,6 @@ Key activities:
 
 ### Phase 4: Data Migration, Testing & Security
 
-**Progress: 90%**
 
 This phase focuses on validating parcel records, testing Salesforce Flows, and evaluating Agentforce interactions.
 
@@ -150,7 +148,7 @@ Key activities:
 
 ### Phase 5: Deployment, Documentation & Maintenance
 
-**Progress: 90%**
+
 
 This phase focuses on preparing the project for deployment, maintaining technical documentation, and identifying future improvements.
 
