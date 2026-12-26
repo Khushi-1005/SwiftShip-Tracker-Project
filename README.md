@@ -67,19 +67,19 @@ Key activities:
 
 **1. Salesforce Object Configuration**
 
-![Shipment Object]"C:\Users\Khushi\Desktop\Project_Screenshots\01-Shipment-Object-setup.png")
+![Shipment Object](01-Shipment-Object-setup.png)
 
 **2. Parcel Custom Object**
 
-![Parcel Custom Object](Phase-2-Salesforce-Development/02-Parcel-Custom-Object.png)
+![Parcel Custom Object](02-Parcel-Custom-Object.png)
 
 **3. Parcel Fields and Relationships**
 
-![Parcel Fields](Phase-2-Salesforce-Development/03-Parcel-Fields-Relationships.png)
+![Parcel Fields](03-Parcel-Fields-Relationships.png)
 
 **4. Parcel Details Flow**
 
-![Parcel Details Flow](Phase-2-Salesforce-Development/04-Parcel-Details-Flow.png)
+![Parcel Details Flow](04-Parcel-Details-Flow.png)
 
 ### Phase 3: Agentforce Development & UI/UX Customization
 
