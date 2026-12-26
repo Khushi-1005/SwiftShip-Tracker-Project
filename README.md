@@ -67,7 +67,7 @@ Key activities:
 
 **1. Salesforce Object Configuration**
 
-![Shipment Object](Phase-2-Salesforce-Development/01-Shipment-Object.png)
+![Shipment Object]"C:\Users\Khushi\Desktop\Project_Screenshots\01-Shipment-Object-setup.png")
 
 **2. Parcel Custom Object**
 
